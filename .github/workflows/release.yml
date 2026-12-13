@@ -24,7 +24,7 @@ jobs:
     needs: create-release
     strategy:
       matrix: 
-        runtime: [win-x64, linux-x64, osx-x64]
+        runtime: [win-x64, linux-x64, osx-x64, osx-arm64]
     env:
       DOTNET_SKIP_FIRST_TIME_EXPERIENCE: 1
     steps:
